@@ -1,0 +1,171 @@
+2025-07-28 11:19:07,222 - Database tables created successfully
+2025-07-28 11:50:03,709 - Database tables created successfully
+2025-07-28 12:38:41,542 - Starting  script
+2025-07-28 12:38:41,599 - Database tables created successfully
+2025-07-28 12:38:41,600 - Loaded 1 domains from C:\Users\admin3\Desktop\projet_analyse_domaine\projet_analyse_domaine\domains_to_scrape.txt
+2025-07-28 12:38:41,606 - Error checking processed domains: Don't know how to join to <Mapper at 0x22f4f29c690; RiskReputation>. Please use the .select_from() method to establish an explicit left side, as well as providing an explicit ON clause if not present already to help resolve the ambiguity.
+2025-07-28 12:57:57,624 - Initializing database...
+2025-07-28 12:57:57,674 - Database tables created successfully
+2025-07-28 12:57:57,680 - Reading domains from file...
+2025-07-28 12:57:57,680 - Starting analysis for 20 domains...
+2025-07-28 12:57:57,680 - Starting analysis for searchrussia.info
+2025-07-28 12:57:57,680 - Starting analysis for searchrussia.info
+2025-07-28 12:57:57,821 - MX lookup failed for searchrussia.info: All nameservers failed to answer the query searchrussia.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:57:58,007 - SPF lookup failed for searchrussia.info: All nameservers failed to answer the query searchrussia.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:03,949 - DMARC lookup failed for searchrussia.info: All nameservers failed to answer the query _dmarc.searchrussia.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:04,091 - DNSBL check failed for searchrussia.info: All nameservers failed to answer the query searchrussia.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:04,139 - Successfully created email analysis for searchrussia.info (domain_id=1)
+2025-07-28 12:58:04,139 - Completed searchrussia.info in 6.46s
+2025-07-28 12:58:04,140 - Starting analysis for naszewspinanie.info
+2025-07-28 12:58:04,140 - Starting analysis for naszewspinanie.info
+2025-07-28 12:58:04,306 - MX lookup failed for naszewspinanie.info: The DNS query name does not exist: naszewspinanie.info.
+2025-07-28 12:58:04,521 - SPF lookup failed for naszewspinanie.info: The DNS query name does not exist: naszewspinanie.info.
+2025-07-28 12:58:05,769 - DMARC lookup failed for naszewspinanie.info: The DNS query name does not exist: _dmarc.naszewspinanie.info.
+2025-07-28 12:58:05,875 - DNSBL check failed for naszewspinanie.info: The DNS query name does not exist: naszewspinanie.info.
+2025-07-28 12:58:05,882 - Successfully created email analysis for naszewspinanie.info (domain_id=2)
+2025-07-28 12:58:05,882 - Completed naszewspinanie.info in 1.74s
+2025-07-28 12:58:06,139 - Starting analysis for webcam-model-worden.info
+2025-07-28 12:58:06,139 - Starting analysis for webcam-model-worden.info
+2025-07-28 12:58:06,493 - MX lookup failed for webcam-model-worden.info: All nameservers failed to answer the query webcam-model-worden.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:06,628 - SPF lookup failed for webcam-model-worden.info: All nameservers failed to answer the query webcam-model-worden.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:09,434 - DMARC lookup failed for webcam-model-worden.info: All nameservers failed to answer the query _dmarc.webcam-model-worden.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:09,588 - DNSBL check failed for webcam-model-worden.info: All nameservers failed to answer the query webcam-model-worden.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:09,592 - Successfully created email analysis for webcam-model-worden.info (domain_id=3)
+2025-07-28 12:58:09,593 - Completed webcam-model-worden.info in 3.45s
+2025-07-28 12:58:09,593 - Starting analysis for isa-sch.info
+2025-07-28 12:58:09,593 - Starting analysis for isa-sch.info
+2025-07-28 12:58:09,742 - MX lookup failed for isa-sch.info: All nameservers failed to answer the query isa-sch.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:09,879 - SPF lookup failed for isa-sch.info: All nameservers failed to answer the query isa-sch.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:13,846 - DMARC lookup failed for isa-sch.info: All nameservers failed to answer the query _dmarc.isa-sch.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:14,332 - DNSBL check failed for isa-sch.info: All nameservers failed to answer the query isa-sch.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:14,484 - Successfully created email analysis for isa-sch.info (domain_id=4)
+2025-07-28 12:58:15,345 - Completed isa-sch.info in 5.75s
+2025-07-28 12:58:15,345 - Starting analysis for badgirlsgonegood.info
+2025-07-28 12:58:15,345 - Starting analysis for badgirlsgonegood.info
+2025-07-28 12:58:15,541 - MX lookup failed for badgirlsgonegood.info: All nameservers failed to answer the query badgirlsgonegood.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:15,697 - SPF lookup failed for badgirlsgonegood.info: All nameservers failed to answer the query badgirlsgonegood.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:18,238 - DMARC lookup failed for badgirlsgonegood.info: All nameservers failed to answer the query _dmarc.badgirlsgonegood.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:20,307 - DNSBL check failed for badgirlsgonegood.info: All nameservers failed to answer the query badgirlsgonegood.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:20,331 - Successfully created email analysis for badgirlsgonegood.info (domain_id=5)
+2025-07-28 12:58:20,331 - Completed badgirlsgonegood.info in 4.99s
+2025-07-28 12:58:20,332 - Starting analysis for saudeuniversal.info
+2025-07-28 12:58:20,332 - Starting analysis for saudeuniversal.info
+2025-07-28 12:58:20,394 - MX lookup failed for saudeuniversal.info: All nameservers failed to answer the query saudeuniversal.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:20,432 - SPF lookup failed for saudeuniversal.info: All nameservers failed to answer the query saudeuniversal.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:23,872 - DMARC lookup failed for saudeuniversal.info: All nameservers failed to answer the query _dmarc.saudeuniversal.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:23,898 - DNSBL check failed for saudeuniversal.info: All nameservers failed to answer the query saudeuniversal.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:23,904 - Successfully created email analysis for saudeuniversal.info (domain_id=6)
+2025-07-28 12:58:23,905 - Completed saudeuniversal.info in 3.57s
+2025-07-28 12:58:23,905 - Starting analysis for sekreturody.info
+2025-07-28 12:58:23,905 - Starting analysis for sekreturody.info
+2025-07-28 12:58:23,960 - MX lookup failed for sekreturody.info: All nameservers failed to answer the query sekreturody.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:24,015 - SPF lookup failed for sekreturody.info: All nameservers failed to answer the query sekreturody.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:28,572 - DMARC lookup failed for sekreturody.info: All nameservers failed to answer the query _dmarc.sekreturody.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:28,634 - DNSBL check failed for sekreturody.info: All nameservers failed to answer the query sekreturody.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:28,639 - Successfully created email analysis for sekreturody.info (domain_id=7)
+2025-07-28 12:58:28,639 - Completed sekreturody.info in 4.73s
+2025-07-28 12:58:28,639 - Starting analysis for black-ocean.info
+2025-07-28 12:58:28,639 - Starting analysis for black-ocean.info
+2025-07-28 12:58:28,786 - MX lookup failed for black-ocean.info: All nameservers failed to answer the query black-ocean.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:28,980 - SPF lookup failed for black-ocean.info: All nameservers failed to answer the query black-ocean.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:32,471 - DMARC lookup failed for black-ocean.info: All nameservers failed to answer the query _dmarc.black-ocean.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:32,686 - DNSBL check failed for black-ocean.info: All nameservers failed to answer the query black-ocean.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:32,705 - Successfully created email analysis for black-ocean.info (domain_id=8)
+2025-07-28 12:58:32,705 - Completed black-ocean.info in 4.07s
+2025-07-28 12:58:32,705 - Starting analysis for theatrenorth.info
+2025-07-28 12:58:32,705 - Starting analysis for theatrenorth.info
+2025-07-28 12:58:32,827 - MX lookup failed for theatrenorth.info: The DNS query name does not exist: theatrenorth.info.
+2025-07-28 12:58:32,928 - SPF lookup failed for theatrenorth.info: The DNS query name does not exist: theatrenorth.info.
+2025-07-28 12:58:34,027 - DMARC lookup failed for theatrenorth.info: The DNS query name does not exist: _dmarc.theatrenorth.info.
+2025-07-28 12:58:34,220 - DNSBL check failed for theatrenorth.info: The DNS query name does not exist: theatrenorth.info.
+2025-07-28 12:58:34,242 - Successfully created email analysis for theatrenorth.info (domain_id=9)
+2025-07-28 12:58:34,242 - Completed theatrenorth.info in 1.54s
+2025-07-28 12:58:34,705 - Starting analysis for divinereyes.info
+2025-07-28 12:58:34,705 - Starting analysis for divinereyes.info
+2025-07-28 12:58:34,898 - MX lookup failed for divinereyes.info: The DNS query name does not exist: divinereyes.info.
+2025-07-28 12:58:35,079 - SPF lookup failed for divinereyes.info: The DNS query name does not exist: divinereyes.info.
+2025-07-28 12:58:36,271 - DMARC lookup failed for divinereyes.info: The DNS query name does not exist: _dmarc.divinereyes.info.
+2025-07-28 12:58:36,401 - DNSBL check failed for divinereyes.info: The DNS query name does not exist: divinereyes.info.
+2025-07-28 12:58:36,429 - Successfully created email analysis for divinereyes.info (domain_id=10)
+2025-07-28 12:58:36,430 - Completed divinereyes.info in 1.72s
+2025-07-28 12:58:36,705 - Starting analysis for kakekomidera.info
+2025-07-28 12:58:36,705 - Starting analysis for kakekomidera.info
+2025-07-28 12:58:36,778 - MX lookup failed for kakekomidera.info: All nameservers failed to answer the query kakekomidera.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:36,840 - SPF lookup failed for kakekomidera.info: All nameservers failed to answer the query kakekomidera.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:39,386 - DMARC lookup failed for kakekomidera.info: All nameservers failed to answer the query _dmarc.kakekomidera.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:39,460 - DNSBL check failed for kakekomidera.info: All nameservers failed to answer the query kakekomidera.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:39,631 - Successfully created email analysis for kakekomidera.info (domain_id=11)
+2025-07-28 12:58:39,631 - Completed kakekomidera.info in 2.93s
+2025-07-28 12:58:39,631 - Starting analysis for elenaricci.info
+2025-07-28 12:58:39,631 - Starting analysis for elenaricci.info
+2025-07-28 12:58:39,840 - MX lookup failed for elenaricci.info: All nameservers failed to answer the query elenaricci.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:39,977 - SPF lookup failed for elenaricci.info: All nameservers failed to answer the query elenaricci.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:46,750 - DMARC lookup failed for elenaricci.info: All nameservers failed to answer the query _dmarc.elenaricci.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:46,949 - DNSBL check failed for elenaricci.info: All nameservers failed to answer the query elenaricci.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:46,952 - Successfully created email analysis for elenaricci.info (domain_id=12)
+2025-07-28 12:58:46,953 - Completed elenaricci.info in 7.32s
+2025-07-28 12:58:46,953 - Starting analysis for nudistmovies.info
+2025-07-28 12:58:46,953 - Starting analysis for nudistmovies.info
+2025-07-28 12:58:47,094 - MX lookup failed for nudistmovies.info: All nameservers failed to answer the query nudistmovies.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:47,287 - SPF lookup failed for nudistmovies.info: All nameservers failed to answer the query nudistmovies.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:52,473 - DMARC lookup failed for nudistmovies.info: All nameservers failed to answer the query _dmarc.nudistmovies.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:52,605 - DNSBL check failed for nudistmovies.info: All nameservers failed to answer the query nudistmovies.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:52,608 - Successfully created email analysis for nudistmovies.info (domain_id=13)
+2025-07-28 12:58:52,608 - Completed nudistmovies.info in 5.66s
+2025-07-28 12:58:52,608 - Starting analysis for seo-x.info
+2025-07-28 12:58:52,608 - Starting analysis for seo-x.info
+2025-07-28 12:58:52,664 - MX lookup failed for seo-x.info: All nameservers failed to answer the query seo-x.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:52,729 - SPF lookup failed for seo-x.info: All nameservers failed to answer the query seo-x.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:54,641 - DMARC lookup failed for seo-x.info: All nameservers failed to answer the query _dmarc.seo-x.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:54,711 - DNSBL check failed for seo-x.info: All nameservers failed to answer the query seo-x.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:54,715 - Successfully created email analysis for seo-x.info (domain_id=14)
+2025-07-28 12:58:54,715 - Completed seo-x.info in 2.11s
+2025-07-28 12:58:54,715 - Starting analysis for legalkoolsmiles.info
+2025-07-28 12:58:54,715 - Starting analysis for legalkoolsmiles.info
+2025-07-28 12:58:54,921 - MX lookup failed for legalkoolsmiles.info: All nameservers failed to answer the query legalkoolsmiles.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:55,136 - SPF lookup failed for legalkoolsmiles.info: All nameservers failed to answer the query legalkoolsmiles.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:58,921 - DMARC lookup failed for legalkoolsmiles.info: All nameservers failed to answer the query _dmarc.legalkoolsmiles.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:59,140 - DNSBL check failed for legalkoolsmiles.info: All nameservers failed to answer the query legalkoolsmiles.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:59,144 - Successfully created email analysis for legalkoolsmiles.info (domain_id=15)
+2025-07-28 12:58:59,144 - Completed legalkoolsmiles.info in 4.43s
+2025-07-28 12:58:59,145 - Starting analysis for sychev.info
+2025-07-28 12:58:59,145 - Starting analysis for sychev.info
+2025-07-28 12:58:59,198 - MX lookup failed for sychev.info: All nameservers failed to answer the query sychev.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:58:59,274 - SPF lookup failed for sychev.info: All nameservers failed to answer the query sychev.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:59:01,941 - DMARC lookup failed for sychev.info: All nameservers failed to answer the query _dmarc.sychev.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:59:01,981 - DNSBL check failed for sychev.info: All nameservers failed to answer the query sychev.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:59:02,001 - Successfully created email analysis for sychev.info (domain_id=16)
+2025-07-28 12:59:02,001 - Completed sychev.info in 2.86s
+2025-07-28 12:59:02,001 - Starting analysis for chml.info
+2025-07-28 12:59:02,001 - Starting analysis for chml.info
+2025-07-28 12:59:02,181 - MX lookup failed for chml.info: The DNS query name does not exist: chml.info.
+2025-07-28 12:59:02,364 - SPF lookup failed for chml.info: The DNS query name does not exist: chml.info.
+2025-07-28 12:59:03,751 - DMARC lookup failed for chml.info: The DNS query name does not exist: _dmarc.chml.info.
+2025-07-28 12:59:03,907 - DNSBL check failed for chml.info: The DNS query name does not exist: chml.info.
+2025-07-28 12:59:03,915 - Successfully created email analysis for chml.info (domain_id=17)
+2025-07-28 12:59:03,915 - Completed chml.info in 1.91s
+2025-07-28 12:59:04,002 - Starting analysis for ethingtonheating.info
+2025-07-28 12:59:04,002 - Starting analysis for ethingtonheating.info
+2025-07-28 12:59:04,124 - MX lookup failed for ethingtonheating.info: The DNS query name does not exist: ethingtonheating.info.
+2025-07-28 12:59:04,238 - SPF lookup failed for ethingtonheating.info: The DNS query name does not exist: ethingtonheating.info.
+2025-07-28 12:59:05,732 - DMARC lookup failed for ethingtonheating.info: The DNS query name does not exist: _dmarc.ethingtonheating.info.
+2025-07-28 12:59:05,833 - DNSBL check failed for ethingtonheating.info: The DNS query name does not exist: ethingtonheating.info.
+2025-07-28 12:59:05,841 - Successfully created email analysis for ethingtonheating.info (domain_id=18)
+2025-07-28 12:59:05,841 - Completed ethingtonheating.info in 1.84s
+2025-07-28 12:59:06,002 - Starting analysis for iapteka.pro
+2025-07-28 12:59:06,002 - Starting analysis for iapteka.pro
+2025-07-28 12:59:06,184 - MX lookup failed for iapteka.pro: The DNS query name does not exist: iapteka.pro.
+2025-07-28 12:59:06,291 - SPF lookup failed for iapteka.pro: The DNS query name does not exist: iapteka.pro.
+2025-07-28 12:59:07,531 - DMARC lookup failed for iapteka.pro: The DNS query name does not exist: _dmarc.iapteka.pro.
+2025-07-28 12:59:07,631 - DNSBL check failed for iapteka.pro: The DNS query name does not exist: iapteka.pro.
+2025-07-28 12:59:07,634 - Successfully created email analysis for iapteka.pro (domain_id=19)
+2025-07-28 12:59:07,635 - Completed iapteka.pro in 1.63s
+2025-07-28 12:59:08,002 - Starting analysis for reisetrips.info
+2025-07-28 12:59:08,002 - Starting analysis for reisetrips.info
+2025-07-28 12:59:08,207 - MX lookup failed for reisetrips.info: All nameservers failed to answer the query reisetrips.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:59:08,481 - SPF lookup failed for reisetrips.info: All nameservers failed to answer the query reisetrips.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:59:13,498 - DMARC lookup failed for reisetrips.info: All nameservers failed to answer the query _dmarc.reisetrips.info. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:59:13,847 - DNSBL check failed for reisetrips.info: All nameservers failed to answer the query reisetrips.info. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 12:59:13,854 - Successfully created email analysis for reisetrips.info (domain_id=20)
+2025-07-28 12:59:13,854 - Completed reisetrips.info in 5.85s
+2025-07-28 12:59:13,878 - Completed analysis for 20 domains

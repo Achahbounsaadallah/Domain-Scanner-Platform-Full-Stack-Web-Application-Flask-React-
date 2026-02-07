@@ -1,0 +1,511 @@
+2025-07-28 13:16:25,532 - INFO - Initializing database...
+2025-07-28 13:16:25,602 - INFO - Reading domains from file...
+2025-07-28 13:16:25,610 - INFO - Starting analysis for 1 domains...
+2025-07-28 13:16:25,612 - INFO - Starting analysis for google.com
+2025-07-28 13:16:25,613 - INFO - Starting analysis for google.com
+2025-07-28 13:16:26,049 - INFO - Successfully created email analysis for google.com (domain_id=21)
+2025-07-28 13:16:26,049 - INFO - Completed google.com in 0.44s
+2025-07-28 13:16:27,614 - INFO - Completed analysis for 1 domains
+2025-07-28 16:54:47,464 - INFO - Initializing database...
+2025-07-28 16:54:47,516 - INFO - Loaded 50 domains
+2025-07-28 16:54:47,517 - INFO - Starting analysis for pagamentopneusofertas.shop
+2025-07-28 16:54:47,518 - INFO - Starting analysis for mobi-cld.cloud
+2025-07-28 16:54:47,518 - INFO - Starting analysis for mobi-lou.cloud
+2025-07-28 16:54:47,519 - INFO - Starting analysis for ok-hepatitiscinfoes-ok.live
+2025-07-28 16:54:47,520 - INFO - Starting analysis for ozsieoijcyio0.live
+2025-07-28 16:54:47,521 - INFO - Starting analysis for myteacup.shop
+2025-07-28 16:54:47,574 - WARNING - MX lookup failed for mobi-lou.cloud: All nameservers failed to answer the query mobi-lou.cloud. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:47,585 - WARNING - MX lookup failed for mobi-cld.cloud: All nameservers failed to answer the query mobi-cld.cloud. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:47,611 - WARNING - SPF lookup failed for mobi-lou.cloud: All nameservers failed to answer the query mobi-lou.cloud. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:47,642 - WARNING - MX lookup failed for ok-hepatitiscinfoes-ok.live: The DNS query name does not exist: ok-hepatitiscinfoes-ok.live.
+2025-07-28 16:54:47,646 - WARNING - SPF lookup failed for mobi-cld.cloud: All nameservers failed to answer the query mobi-cld.cloud. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:47,670 - WARNING - MX lookup failed for pagamentopneusofertas.shop: All nameservers failed to answer the query pagamentopneusofertas.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:47,728 - WARNING - MX lookup failed for myteacup.shop: All nameservers failed to answer the query myteacup.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:47,748 - WARNING - SPF lookup failed for ok-hepatitiscinfoes-ok.live: The DNS query name does not exist: ok-hepatitiscinfoes-ok.live.
+2025-07-28 16:54:47,787 - WARNING - MX lookup failed for ozsieoijcyio0.live: All nameservers failed to answer the query ozsieoijcyio0.live. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:47,895 - WARNING - SPF lookup failed for pagamentopneusofertas.shop: All nameservers failed to answer the query pagamentopneusofertas.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:47,923 - WARNING - SPF lookup failed for myteacup.shop: All nameservers failed to answer the query myteacup.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:47,925 - WARNING - SPF lookup failed for ozsieoijcyio0.live: All nameservers failed to answer the query ozsieoijcyio0.live. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:48,034 - WARNING - DMARC lookup failed for mobi-lou.cloud: All nameservers failed to answer the query _dmarc.mobi-lou.cloud. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:48,096 - WARNING - DNSBL check failed for mobi-lou.cloud: All nameservers failed to answer the query mobi-lou.cloud. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:48,097 - INFO - Completed analysis for mobi-lou.cloud in 0.58s
+2025-07-28 16:54:48,097 - WARNING - DMARC lookup failed for mobi-cld.cloud: All nameservers failed to answer the query _dmarc.mobi-cld.cloud. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:48,100 - INFO - Starting analysis for namesafe.cloud
+2025-07-28 16:54:48,131 - INFO - ✅ Saved email analysis for mobi-lou.cloud
+2025-07-28 16:54:48,150 - WARNING - MX lookup failed for namesafe.cloud: All nameservers failed to answer the query namesafe.cloud. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:48,170 - WARNING - DNSBL check failed for mobi-cld.cloud: All nameservers failed to answer the query mobi-cld.cloud. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:48,171 - INFO - Completed analysis for mobi-cld.cloud in 0.65s
+2025-07-28 16:54:48,171 - INFO - Starting analysis for owohomedecor.cloud
+2025-07-28 16:54:48,183 - WARNING - SPF lookup failed for namesafe.cloud: All nameservers failed to answer the query namesafe.cloud. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:48,383 - WARNING - MX lookup failed for owohomedecor.cloud: All nameservers failed to answer the query owohomedecor.cloud. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:48,580 - WARNING - SPF lookup failed for owohomedecor.cloud: All nameservers failed to answer the query owohomedecor.cloud. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:48,627 - WARNING - DMARC lookup failed for namesafe.cloud: All nameservers failed to answer the query _dmarc.namesafe.cloud. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:48,663 - WARNING - DNSBL check failed for namesafe.cloud: All nameservers failed to answer the query namesafe.cloud. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:48,664 - INFO - Completed analysis for namesafe.cloud in 0.55s
+2025-07-28 16:54:48,664 - INFO - Starting analysis for linkrajabet123.live
+2025-07-28 16:54:49,009 - WARNING - MX lookup failed for linkrajabet123.live: All nameservers failed to answer the query linkrajabet123.live. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:49,157 - WARNING - DMARC lookup failed for ok-hepatitiscinfoes-ok.live: The DNS query name does not exist: _dmarc.ok-hepatitiscinfoes-ok.live.
+2025-07-28 16:54:49,237 - WARNING - SPF lookup failed for linkrajabet123.live: All nameservers failed to answer the query linkrajabet123.live. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:49,284 - WARNING - DNSBL check failed for ok-hepatitiscinfoes-ok.live: The DNS query name does not exist: ok-hepatitiscinfoes-ok.live.
+2025-07-28 16:54:49,284 - INFO - Completed analysis for ok-hepatitiscinfoes-ok.live in 1.76s
+2025-07-28 16:54:49,285 - INFO - Starting analysis for linkoceanslot88.live
+2025-07-28 16:54:49,563 - INFO - ✅ Saved email analysis for mobi-cld.cloud
+2025-07-28 16:54:49,704 - WARNING - MX lookup failed for linkoceanslot88.live: The DNS query name does not exist: linkoceanslot88.live.
+2025-07-28 16:54:49,764 - WARNING - DMARC lookup failed for ozsieoijcyio0.live: All nameservers failed to answer the query _dmarc.ozsieoijcyio0.live. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:49,862 - WARNING - DNSBL check failed for ozsieoijcyio0.live: All nameservers failed to answer the query ozsieoijcyio0.live. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:49,862 - INFO - Completed analysis for ozsieoijcyio0.live in 2.34s
+2025-07-28 16:54:49,862 - INFO - Starting analysis for mandelkind.cloud
+2025-07-28 16:54:49,905 - WARNING - SPF lookup failed for linkoceanslot88.live: The DNS query name does not exist: linkoceanslot88.live.
+2025-07-28 16:54:49,926 - WARNING - MX lookup failed for mandelkind.cloud: All nameservers failed to answer the query mandelkind.cloud. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:49,974 - WARNING - DMARC lookup failed for myteacup.shop: All nameservers failed to answer the query _dmarc.myteacup.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:49,984 - WARNING - DMARC lookup failed for pagamentopneusofertas.shop: All nameservers failed to answer the query _dmarc.pagamentopneusofertas.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:49,993 - WARNING - SPF lookup failed for mandelkind.cloud: All nameservers failed to answer the query mandelkind.cloud. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:50,176 - WARNING - DNSBL check failed for myteacup.shop: All nameservers failed to answer the query myteacup.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:50,176 - INFO - Completed analysis for myteacup.shop in 2.65s
+2025-07-28 16:54:50,177 - INFO - Starting analysis for my-indiarummies-ok.live
+2025-07-28 16:54:50,196 - WARNING - DNSBL check failed for pagamentopneusofertas.shop: All nameservers failed to answer the query pagamentopneusofertas.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:50,197 - INFO - Completed analysis for pagamentopneusofertas.shop in 2.68s
+2025-07-28 16:54:50,197 - INFO - Starting analysis for on-hepatitiscinfo-ok.live
+2025-07-28 16:54:50,215 - WARNING - MX lookup failed for my-indiarummies-ok.live: All nameservers failed to answer the query my-indiarummies-ok.live. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:50,258 - WARNING - MX lookup failed for on-hepatitiscinfo-ok.live: All nameservers failed to answer the query on-hepatitiscinfo-ok.live. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:50,280 - WARNING - SPF lookup failed for my-indiarummies-ok.live: All nameservers failed to answer the query my-indiarummies-ok.live. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:50,281 - INFO - ✅ Saved email analysis for namesafe.cloud
+2025-07-28 16:54:50,424 - WARNING - DMARC lookup failed for owohomedecor.cloud: All nameservers failed to answer the query _dmarc.owohomedecor.cloud. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:50,447 - WARNING - SPF lookup failed for on-hepatitiscinfo-ok.live: All nameservers failed to answer the query on-hepatitiscinfo-ok.live. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:50,481 - WARNING - DMARC lookup failed for mandelkind.cloud: All nameservers failed to answer the query _dmarc.mandelkind.cloud. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:50,516 - WARNING - DNSBL check failed for owohomedecor.cloud: All nameservers failed to answer the query owohomedecor.cloud. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:50,517 - INFO - Completed analysis for owohomedecor.cloud in 2.35s
+2025-07-28 16:54:50,517 - INFO - Starting analysis for mobile-vel.live
+2025-07-28 16:54:50,529 - WARNING - DNSBL check failed for mandelkind.cloud: All nameservers failed to answer the query mandelkind.cloud. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:50,529 - INFO - Completed analysis for mandelkind.cloud in 0.67s
+2025-07-28 16:54:50,530 - INFO - Starting analysis for unefeteaparis.com
+2025-07-28 16:54:50,581 - WARNING - MX lookup failed for mobile-vel.live: All nameservers failed to answer the query mobile-vel.live. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:50,646 - WARNING - SPF lookup failed for mobile-vel.live: All nameservers failed to answer the query mobile-vel.live. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:50,744 - WARNING - MX lookup failed for unefeteaparis.com: All nameservers failed to answer the query unefeteaparis.com. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:50,837 - WARNING - DMARC lookup failed for my-indiarummies-ok.live: All nameservers failed to answer the query _dmarc.my-indiarummies-ok.live. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:50,923 - WARNING - DMARC lookup failed for on-hepatitiscinfo-ok.live: All nameservers failed to answer the query _dmarc.on-hepatitiscinfo-ok.live. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:50,924 - WARNING - DNSBL check failed for my-indiarummies-ok.live: All nameservers failed to answer the query my-indiarummies-ok.live. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:50,924 - INFO - Completed analysis for my-indiarummies-ok.live in 0.75s
+2025-07-28 16:54:50,924 - INFO - Starting analysis for shopsinmarbella.com
+2025-07-28 16:54:50,978 - WARNING - MX lookup failed for shopsinmarbella.com: All nameservers failed to answer the query shopsinmarbella.com. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:50,980 - WARNING - DNSBL check failed for on-hepatitiscinfo-ok.live: All nameservers failed to answer the query on-hepatitiscinfo-ok.live. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:50,981 - INFO - Completed analysis for on-hepatitiscinfo-ok.live in 0.78s
+2025-07-28 16:54:50,982 - INFO - Starting analysis for secunmrepos.com
+2025-07-28 16:54:51,042 - WARNING - SPF lookup failed for shopsinmarbella.com: All nameservers failed to answer the query shopsinmarbella.com. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:51,043 - WARNING - SPF lookup failed for unefeteaparis.com: All nameservers failed to answer the query unefeteaparis.com. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:51,065 - WARNING - DMARC lookup failed for mobile-vel.live: All nameservers failed to answer the query _dmarc.mobile-vel.live. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:51,106 - WARNING - DMARC lookup failed for linkrajabet123.live: All nameservers failed to answer the query _dmarc.linkrajabet123.live. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:51,106 - WARNING - DNSBL check failed for mobile-vel.live: All nameservers failed to answer the query mobile-vel.live. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:51,107 - INFO - Completed analysis for mobile-vel.live in 0.59s
+2025-07-28 16:54:51,107 - INFO - Starting analysis for entersonido.com
+2025-07-28 16:54:51,302 - WARNING - DMARC lookup failed for linkoceanslot88.live: The DNS query name does not exist: _dmarc.linkoceanslot88.live.
+2025-07-28 16:54:51,305 - WARNING - DNSBL check failed for linkrajabet123.live: All nameservers failed to answer the query linkrajabet123.live. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:51,306 - INFO - Completed analysis for linkrajabet123.live in 2.64s
+2025-07-28 16:54:51,306 - INFO - Starting analysis for saunanviisaus.com
+2025-07-28 16:54:51,441 - WARNING - DNSBL check failed for linkoceanslot88.live: The DNS query name does not exist: linkoceanslot88.live.
+2025-07-28 16:54:51,495 - INFO - Completed analysis for linkoceanslot88.live in 2.21s
+2025-07-28 16:54:51,502 - INFO - Starting analysis for manstermed.com
+2025-07-28 16:54:51,547 - WARNING - DMARC lookup failed for shopsinmarbella.com: All nameservers failed to answer the query _dmarc.shopsinmarbella.com. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:51,572 - INFO - ✅ Saved email analysis for ok-hepatitiscinfoes-ok.live
+2025-07-28 16:54:51,600 - WARNING - DNSBL check failed for shopsinmarbella.com: All nameservers failed to answer the query shopsinmarbella.com. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:51,601 - INFO - Completed analysis for shopsinmarbella.com in 0.68s
+2025-07-28 16:54:51,601 - INFO - Starting analysis for eetaylor.com
+2025-07-28 16:54:51,724 - WARNING - MX lookup failed for manstermed.com: All nameservers failed to answer the query manstermed.com. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:51,958 - WARNING - SPF lookup failed for manstermed.com: All nameservers failed to answer the query manstermed.com. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:52,511 - INFO - Completed analysis for entersonido.com in 1.40s
+2025-07-28 16:54:52,512 - INFO - Starting analysis for bridgeportbmw.com
+2025-07-28 16:54:52,576 - WARNING - MX lookup failed for bridgeportbmw.com: All nameservers failed to answer the query bridgeportbmw.com. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:52,643 - WARNING - SPF lookup failed for bridgeportbmw.com: All nameservers failed to answer the query bridgeportbmw.com. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:52,726 - INFO - Completed analysis for saunanviisaus.com in 1.42s
+2025-07-28 16:54:52,727 - INFO - Starting analysis for brzsupport.com
+2025-07-28 16:54:52,765 - WARNING - MX lookup failed for brzsupport.com: All nameservers failed to answer the query brzsupport.com. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:52,830 - WARNING - SPF lookup failed for brzsupport.com: All nameservers failed to answer the query brzsupport.com. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:52,870 - INFO - ✅ Saved email analysis for ozsieoijcyio0.live
+2025-07-28 16:54:52,874 - WARNING - DMARC lookup failed for unefeteaparis.com: All nameservers failed to answer the query _dmarc.unefeteaparis.com. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:52,965 - WARNING - DNSBL check failed for unefeteaparis.com: All nameservers failed to answer the query unefeteaparis.com. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:52,966 - INFO - Completed analysis for unefeteaparis.com in 2.44s
+2025-07-28 16:54:52,966 - INFO - Starting analysis for muraterbas.com
+2025-07-28 16:54:53,206 - WARNING - DMARC lookup failed for bridgeportbmw.com: All nameservers failed to answer the query _dmarc.bridgeportbmw.com. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:53,234 - INFO - Completed analysis for secunmrepos.com in 2.25s
+2025-07-28 16:54:53,234 - INFO - Starting analysis for ecolepourtous.com
+2025-07-28 16:54:53,281 - WARNING - DNSBL check failed for bridgeportbmw.com: All nameservers failed to answer the query bridgeportbmw.com. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:53,282 - INFO - Completed analysis for bridgeportbmw.com in 0.77s
+2025-07-28 16:54:53,282 - INFO - Starting analysis for hvalersafari.com
+2025-07-28 16:54:53,345 - WARNING - DMARC lookup failed for brzsupport.com: All nameservers failed to answer the query _dmarc.brzsupport.com. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:53,358 - WARNING - MX lookup failed for hvalersafari.com: All nameservers failed to answer the query hvalersafari.com. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:53,363 - WARNING - MX lookup failed for ecolepourtous.com: The DNS query name does not exist: ecolepourtous.com.
+2025-07-28 16:54:53,414 - WARNING - DNSBL check failed for brzsupport.com: All nameservers failed to answer the query brzsupport.com. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:53,414 - INFO - Completed analysis for brzsupport.com in 0.69s
+2025-07-28 16:54:53,415 - INFO - Starting analysis for vicscatering.com
+2025-07-28 16:54:53,430 - WARNING - SPF lookup failed for hvalersafari.com: All nameservers failed to answer the query hvalersafari.com. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:53,490 - WARNING - SPF lookup failed for ecolepourtous.com: The DNS query name does not exist: ecolepourtous.com.
+2025-07-28 16:54:53,866 - WARNING - DMARC lookup failed for hvalersafari.com: All nameservers failed to answer the query _dmarc.hvalersafari.com. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:53,971 - WARNING - DNSBL check failed for hvalersafari.com: All nameservers failed to answer the query hvalersafari.com. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:53,972 - INFO - Completed analysis for hvalersafari.com in 0.68s
+2025-07-28 16:54:53,972 - INFO - Starting analysis for fedbi.com
+2025-07-28 16:54:54,009 - WARNING - MX lookup failed for fedbi.com: All nameservers failed to answer the query fedbi.com. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:54,053 - WARNING - SPF lookup failed for fedbi.com: All nameservers failed to answer the query fedbi.com. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:54,108 - WARNING - DMARC lookup failed for manstermed.com: All nameservers failed to answer the query _dmarc.manstermed.com. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:54,202 - INFO - ✅ Saved email analysis for myteacup.shop
+2025-07-28 16:54:54,239 - WARNING - DNSBL check failed for manstermed.com: All nameservers failed to answer the query manstermed.com. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:54,239 - INFO - Completed analysis for manstermed.com in 2.72s
+2025-07-28 16:54:54,239 - INFO - Starting analysis for vuevis.shop
+2025-07-28 16:54:54,463 - WARNING - MX lookup failed for vuevis.shop: The DNS query name does not exist: vuevis.shop.
+2025-07-28 16:54:54,521 - WARNING - DMARC lookup failed for fedbi.com: All nameservers failed to answer the query _dmarc.fedbi.com. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:54,570 - WARNING - SPF lookup failed for vuevis.shop: The DNS query name does not exist: vuevis.shop.
+2025-07-28 16:54:54,590 - WARNING - DNSBL check failed for fedbi.com: All nameservers failed to answer the query fedbi.com. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:54,590 - INFO - Completed analysis for fedbi.com in 0.62s
+2025-07-28 16:54:54,597 - INFO - Starting analysis for dere8balcilik.shop
+2025-07-28 16:54:54,703 - WARNING - MX lookup failed for dere8balcilik.shop: The DNS query name does not exist: dere8balcilik.shop.
+2025-07-28 16:54:54,839 - WARNING - DMARC lookup failed for ecolepourtous.com: The DNS query name does not exist: _dmarc.ecolepourtous.com.
+2025-07-28 16:54:54,896 - WARNING - SPF lookup failed for dere8balcilik.shop: The DNS query name does not exist: dere8balcilik.shop.
+2025-07-28 16:54:54,923 - INFO - Completed analysis for muraterbas.com in 1.96s
+2025-07-28 16:54:54,925 - INFO - Starting analysis for 96wzx3.shop
+2025-07-28 16:54:54,978 - WARNING - MX lookup failed for 96wzx3.shop: All nameservers failed to answer the query 96wzx3.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:55,046 - WARNING - SPF lookup failed for 96wzx3.shop: All nameservers failed to answer the query 96wzx3.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:55,056 - WARNING - DNSBL check failed for ecolepourtous.com: The DNS query name does not exist: ecolepourtous.com.
+2025-07-28 16:54:55,058 - INFO - Completed analysis for ecolepourtous.com in 1.82s
+2025-07-28 16:54:55,060 - INFO - Starting analysis for neonfc.shop
+2025-07-28 16:54:55,197 - INFO - Completed analysis for vicscatering.com in 1.78s
+2025-07-28 16:54:55,197 - INFO - Starting analysis for rylianee.shop
+2025-07-28 16:54:55,272 - WARNING - MX lookup failed for neonfc.shop: All nameservers failed to answer the query neonfc.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:55,394 - WARNING - MX lookup failed for rylianee.shop: The DNS query name does not exist: rylianee.shop.
+2025-07-28 16:54:55,395 - WARNING - DMARC lookup failed for 96wzx3.shop: All nameservers failed to answer the query _dmarc.96wzx3.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:55,410 - WARNING - SPF lookup failed for neonfc.shop: All nameservers failed to answer the query neonfc.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:55,428 - INFO - ✅ Saved email analysis for pagamentopneusofertas.shop
+2025-07-28 16:54:55,430 - WARNING - DNSBL check failed for 96wzx3.shop: All nameservers failed to answer the query 96wzx3.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:55,432 - INFO - Completed analysis for 96wzx3.shop in 0.51s
+2025-07-28 16:54:55,463 - INFO - Starting analysis for itsibs.shop
+2025-07-28 16:54:55,594 - WARNING - SPF lookup failed for rylianee.shop: The DNS query name does not exist: rylianee.shop.
+2025-07-28 16:54:55,677 - WARNING - DMARC lookup failed for vuevis.shop: The DNS query name does not exist: _dmarc.vuevis.shop.
+2025-07-28 16:54:55,702 - WARNING - MX lookup failed for itsibs.shop: All nameservers failed to answer the query itsibs.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:55,799 - WARNING - DNSBL check failed for vuevis.shop: The DNS query name does not exist: vuevis.shop.
+2025-07-28 16:54:55,799 - INFO - Completed analysis for vuevis.shop in 1.56s
+2025-07-28 16:54:55,799 - INFO - Starting analysis for ncr8f5.shop
+2025-07-28 16:54:55,855 - WARNING - MX lookup failed for ncr8f5.shop: All nameservers failed to answer the query ncr8f5.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:55,858 - WARNING - SPF lookup failed for itsibs.shop: All nameservers failed to answer the query itsibs.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:55,915 - WARNING - SPF lookup failed for ncr8f5.shop: All nameservers failed to answer the query ncr8f5.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:56,046 - INFO - ✅ Saved email analysis for owohomedecor.cloud
+2025-07-28 16:54:56,049 - WARNING - DMARC lookup failed for dere8balcilik.shop: The DNS query name does not exist: _dmarc.dere8balcilik.shop.
+2025-07-28 16:54:56,183 - WARNING - DNSBL check failed for dere8balcilik.shop: The DNS query name does not exist: dere8balcilik.shop.
+2025-07-28 16:54:56,183 - INFO - Completed analysis for dere8balcilik.shop in 1.59s
+2025-07-28 16:54:56,183 - INFO - Starting analysis for nikkama.shop
+2025-07-28 16:54:56,250 - WARNING - MX lookup failed for nikkama.shop: All nameservers failed to answer the query nikkama.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:56,345 - WARNING - SPF lookup failed for nikkama.shop: All nameservers failed to answer the query nikkama.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:56,363 - WARNING - DMARC lookup failed for ncr8f5.shop: All nameservers failed to answer the query _dmarc.ncr8f5.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:56,424 - WARNING - DNSBL check failed for ncr8f5.shop: All nameservers failed to answer the query ncr8f5.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:56,424 - INFO - Completed analysis for ncr8f5.shop in 0.62s
+2025-07-28 16:54:56,426 - INFO - Starting analysis for jptfdvh.shop
+2025-07-28 16:54:56,632 - WARNING - DMARC lookup failed for rylianee.shop: The DNS query name does not exist: _dmarc.rylianee.shop.
+2025-07-28 16:54:56,637 - WARNING - MX lookup failed for jptfdvh.shop: All nameservers failed to answer the query jptfdvh.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:56,705 - WARNING - MX lookup failed for eetaylor.com: The resolution lifetime expired after 5.103 seconds: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered The DNS operation timed out.
+2025-07-28 16:54:56,763 - WARNING - DMARC lookup failed for nikkama.shop: All nameservers failed to answer the query _dmarc.nikkama.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:56,814 - WARNING - DNSBL check failed for nikkama.shop: All nameservers failed to answer the query nikkama.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:56,815 - INFO - Completed analysis for nikkama.shop in 0.63s
+2025-07-28 16:54:56,816 - INFO - Starting analysis for 24-1252363.shop
+2025-07-28 16:54:56,831 - WARNING - DNSBL check failed for rylianee.shop: The DNS query name does not exist: rylianee.shop.
+2025-07-28 16:54:56,831 - INFO - Completed analysis for rylianee.shop in 1.63s
+2025-07-28 16:54:56,832 - INFO - Starting analysis for 9yx4k9.shop
+2025-07-28 16:54:56,870 - WARNING - SPF lookup failed for jptfdvh.shop: All nameservers failed to answer the query jptfdvh.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:56,939 - WARNING - MX lookup failed for 9yx4k9.shop: The DNS query name does not exist: 9yx4k9.shop.
+2025-07-28 16:54:57,013 - WARNING - MX lookup failed for 24-1252363.shop: All nameservers failed to answer the query 24-1252363.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:57,046 - WARNING - SPF lookup failed for 9yx4k9.shop: The DNS query name does not exist: 9yx4k9.shop.
+2025-07-28 16:54:57,228 - WARNING - SPF lookup failed for 24-1252363.shop: All nameservers failed to answer the query 24-1252363.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:57,298 - WARNING - DMARC lookup failed for neonfc.shop: All nameservers failed to answer the query _dmarc.neonfc.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:57,334 - INFO - ✅ Saved email analysis for mandelkind.cloud
+2025-07-28 16:54:57,502 - WARNING - DNSBL check failed for neonfc.shop: All nameservers failed to answer the query neonfc.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:57,503 - INFO - Completed analysis for neonfc.shop in 2.44s
+2025-07-28 16:54:57,503 - INFO - Starting analysis for 4f6jmb.shop
+2025-07-28 16:54:57,719 - WARNING - DMARC lookup failed for itsibs.shop: All nameservers failed to answer the query _dmarc.itsibs.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:57,850 - WARNING - DNSBL check failed for itsibs.shop: All nameservers failed to answer the query itsibs.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:57,850 - INFO - Completed analysis for itsibs.shop in 2.38s
+2025-07-28 16:54:57,851 - INFO - Starting analysis for gamaturka.shop
+2025-07-28 16:54:57,907 - INFO - Completed analysis for 4f6jmb.shop in 0.40s
+2025-07-28 16:54:57,907 - INFO - Starting analysis for mrdmjy.shop
+2025-07-28 16:54:58,052 - WARNING - MX lookup failed for mrdmjy.shop: All nameservers failed to answer the query mrdmjy.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:58,056 - WARNING - MX lookup failed for gamaturka.shop: All nameservers failed to answer the query gamaturka.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:58,186 - WARNING - DMARC lookup failed for 9yx4k9.shop: The DNS query name does not exist: _dmarc.9yx4k9.shop.
+2025-07-28 16:54:58,265 - WARNING - SPF lookup failed for gamaturka.shop: All nameservers failed to answer the query gamaturka.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:58,266 - WARNING - SPF lookup failed for mrdmjy.shop: All nameservers failed to answer the query mrdmjy.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:58,379 - WARNING - DNSBL check failed for 9yx4k9.shop: The DNS query name does not exist: 9yx4k9.shop.
+2025-07-28 16:54:58,437 - INFO - ✅ Saved email analysis for my-indiarummies-ok.live
+2025-07-28 16:54:58,443 - INFO - Completed analysis for 9yx4k9.shop in 1.61s
+2025-07-28 16:54:58,444 - INFO - Starting analysis for fzsgne12.shop
+2025-07-28 16:54:58,558 - WARNING - MX lookup failed for fzsgne12.shop: The DNS query name does not exist: fzsgne12.shop.
+2025-07-28 16:54:58,671 - WARNING - SPF lookup failed for fzsgne12.shop: The DNS query name does not exist: fzsgne12.shop.
+2025-07-28 16:54:58,810 - WARNING - DMARC lookup failed for jptfdvh.shop: All nameservers failed to answer the query _dmarc.jptfdvh.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:58,935 - WARNING - DNSBL check failed for jptfdvh.shop: All nameservers failed to answer the query jptfdvh.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:58,936 - INFO - Completed analysis for jptfdvh.shop in 2.51s
+2025-07-28 16:54:58,937 - INFO - Starting analysis for c5ekwm.shop
+2025-07-28 16:54:58,957 - INFO - ✅ Saved email analysis for on-hepatitiscinfo-ok.live
+2025-07-28 16:54:58,992 - WARNING - MX lookup failed for c5ekwm.shop: All nameservers failed to answer the query c5ekwm.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:59,029 - WARNING - SPF lookup failed for c5ekwm.shop: All nameservers failed to answer the query c5ekwm.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:59,149 - WARNING - DMARC lookup failed for 24-1252363.shop: All nameservers failed to answer the query _dmarc.24-1252363.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:59,239 - WARNING - DNSBL check failed for 24-1252363.shop: All nameservers failed to answer the query 24-1252363.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:59,240 - INFO - Completed analysis for 24-1252363.shop in 2.42s
+2025-07-28 16:54:59,240 - INFO - Starting analysis for allday7.shop
+2025-07-28 16:54:59,435 - WARNING - MX lookup failed for allday7.shop: All nameservers failed to answer the query allday7.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:59,442 - WARNING - DMARC lookup failed for c5ekwm.shop: All nameservers failed to answer the query _dmarc.c5ekwm.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:59,504 - WARNING - DNSBL check failed for c5ekwm.shop: All nameservers failed to answer the query c5ekwm.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:59,509 - INFO - Completed analysis for c5ekwm.shop in 0.57s
+2025-07-28 16:54:59,514 - INFO - Starting analysis for tiyanaa.shop
+2025-07-28 16:54:59,554 - WARNING - MX lookup failed for tiyanaa.shop: All nameservers failed to answer the query tiyanaa.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:59,598 - WARNING - SPF lookup failed for tiyanaa.shop: All nameservers failed to answer the query tiyanaa.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:59,654 - WARNING - SPF lookup failed for allday7.shop: All nameservers failed to answer the query allday7.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:54:59,680 - INFO - ✅ Saved email analysis for mobile-vel.live
+2025-07-28 16:54:59,909 - WARNING - DMARC lookup failed for fzsgne12.shop: The DNS query name does not exist: _dmarc.fzsgne12.shop.
+2025-07-28 16:55:00,039 - WARNING - DMARC lookup failed for tiyanaa.shop: All nameservers failed to answer the query _dmarc.tiyanaa.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:55:00,061 - WARNING - DNSBL check failed for fzsgne12.shop: The DNS query name does not exist: fzsgne12.shop.
+2025-07-28 16:55:00,061 - INFO - Completed analysis for fzsgne12.shop in 1.61s
+2025-07-28 16:55:00,062 - INFO - Starting analysis for dailyusafashion.shop
+2025-07-28 16:55:00,066 - WARNING - DNSBL check failed for tiyanaa.shop: All nameservers failed to answer the query tiyanaa.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:55:00,067 - INFO - Completed analysis for tiyanaa.shop in 0.55s
+2025-07-28 16:55:00,067 - INFO - Starting analysis for kouzou-kaikaku.shop
+2025-07-28 16:55:00,110 - WARNING - MX lookup failed for dailyusafashion.shop: All nameservers failed to answer the query dailyusafashion.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:55:00,129 - WARNING - MX lookup failed for kouzou-kaikaku.shop: All nameservers failed to answer the query kouzou-kaikaku.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:55:00,158 - WARNING - SPF lookup failed for dailyusafashion.shop: All nameservers failed to answer the query dailyusafashion.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:55:00,160 - WARNING - SPF lookup failed for kouzou-kaikaku.shop: All nameservers failed to answer the query kouzou-kaikaku.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:55:00,237 - WARNING - DMARC lookup failed for mrdmjy.shop: All nameservers failed to answer the query _dmarc.mrdmjy.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:55:00,299 - WARNING - DMARC lookup failed for gamaturka.shop: All nameservers failed to answer the query _dmarc.gamaturka.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:55:00,402 - INFO - ✅ Saved email analysis for linkrajabet123.live
+2025-07-28 16:55:00,434 - WARNING - DNSBL check failed for mrdmjy.shop: All nameservers failed to answer the query mrdmjy.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:55:00,435 - INFO - Completed analysis for mrdmjy.shop in 2.52s
+2025-07-28 16:55:00,435 - INFO - Starting analysis for crayroyy.shop
+2025-07-28 16:55:00,512 - WARNING - DNSBL check failed for gamaturka.shop: All nameservers failed to answer the query gamaturka.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:55:00,513 - INFO - Completed analysis for gamaturka.shop in 2.66s
+2025-07-28 16:55:00,514 - INFO - Starting analysis for h05m2w.shop
+2025-07-28 16:55:00,550 - WARNING - MX lookup failed for h05m2w.shop: All nameservers failed to answer the query h05m2w.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:55:00,578 - WARNING - DMARC lookup failed for kouzou-kaikaku.shop: All nameservers failed to answer the query _dmarc.kouzou-kaikaku.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:55:00,591 - WARNING - SPF lookup failed for h05m2w.shop: All nameservers failed to answer the query h05m2w.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:55:00,592 - WARNING - DMARC lookup failed for dailyusafashion.shop: All nameservers failed to answer the query _dmarc.dailyusafashion.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:55:00,621 - WARNING - DNSBL check failed for kouzou-kaikaku.shop: All nameservers failed to answer the query kouzou-kaikaku.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:55:00,621 - INFO - Completed analysis for kouzou-kaikaku.shop in 0.55s
+2025-07-28 16:55:00,631 - WARNING - MX lookup failed for crayroyy.shop: The DNS query name does not exist: crayroyy.shop.
+2025-07-28 16:55:00,633 - WARNING - DNSBL check failed for dailyusafashion.shop: All nameservers failed to answer the query dailyusafashion.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:55:00,634 - INFO - Completed analysis for dailyusafashion.shop in 0.57s
+2025-07-28 16:55:00,737 - WARNING - SPF lookup failed for crayroyy.shop: The DNS query name does not exist: crayroyy.shop.
+2025-07-28 16:55:01,031 - WARNING - DMARC lookup failed for h05m2w.shop: All nameservers failed to answer the query _dmarc.h05m2w.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:55:01,097 - WARNING - DNSBL check failed for h05m2w.shop: All nameservers failed to answer the query h05m2w.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:55:01,098 - INFO - Completed analysis for h05m2w.shop in 0.58s
+2025-07-28 16:55:01,334 - INFO - ✅ Saved email analysis for linkoceanslot88.live
+2025-07-28 16:55:01,661 - WARNING - DMARC lookup failed for allday7.shop: All nameservers failed to answer the query _dmarc.allday7.shop. IN TXT: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:55:01,787 - WARNING - DNSBL check failed for allday7.shop: All nameservers failed to answer the query allday7.shop. IN MX: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered SERVFAIL
+2025-07-28 16:55:01,788 - INFO - Completed analysis for allday7.shop in 2.55s
+2025-07-28 16:55:01,807 - WARNING - SPF lookup failed for eetaylor.com: The resolution lifetime expired after 5.101 seconds: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered The DNS operation timed out.
+2025-07-28 16:55:02,162 - WARNING - DMARC lookup failed for crayroyy.shop: The DNS query name does not exist: _dmarc.crayroyy.shop.
+2025-07-28 16:55:02,274 - WARNING - DNSBL check failed for crayroyy.shop: The DNS query name does not exist: crayroyy.shop.
+2025-07-28 16:55:02,274 - INFO - Completed analysis for crayroyy.shop in 1.84s
+2025-07-28 16:55:02,575 - INFO - ✅ Saved email analysis for shopsinmarbella.com
+2025-07-28 16:55:04,027 - INFO - ✅ Saved email analysis for entersonido.com
+2025-07-28 16:55:05,186 - INFO - ✅ Saved email analysis for saunanviisaus.com
+2025-07-28 16:55:06,355 - INFO - ✅ Saved email analysis for unefeteaparis.com
+2025-07-28 16:55:06,991 - INFO - ✅ Saved email analysis for secunmrepos.com
+2025-07-28 16:55:08,297 - INFO - ✅ Saved email analysis for bridgeportbmw.com
+2025-07-28 16:55:09,562 - INFO - ✅ Saved email analysis for brzsupport.com
+2025-07-28 16:55:10,705 - INFO - ✅ Saved email analysis for hvalersafari.com
+2025-07-28 16:55:11,288 - INFO - ✅ Saved email analysis for manstermed.com
+2025-07-28 16:55:12,397 - INFO - ✅ Saved email analysis for fedbi.com
+2025-07-28 16:55:13,407 - INFO - ✅ Saved email analysis for muraterbas.com
+2025-07-28 16:55:14,995 - INFO - ✅ Saved email analysis for ecolepourtous.com
+2025-07-28 16:55:15,651 - INFO - ✅ Saved email analysis for vicscatering.com
+2025-07-28 16:55:16,310 - INFO - ✅ Saved email analysis for 96wzx3.shop
+2025-07-28 16:55:17,384 - INFO - ✅ Saved email analysis for vuevis.shop
+2025-07-28 16:55:18,688 - INFO - ✅ Saved email analysis for dere8balcilik.shop
+2025-07-28 16:55:19,536 - INFO - ✅ Saved email analysis for ncr8f5.shop
+2025-07-28 16:55:20,996 - INFO - ✅ Saved email analysis for nikkama.shop
+2025-07-28 16:55:21,786 - INFO - ✅ Saved email analysis for rylianee.shop
+2025-07-28 16:55:22,764 - INFO - ✅ Saved email analysis for neonfc.shop
+2025-07-28 16:55:23,619 - INFO - ✅ Saved email analysis for itsibs.shop
+2025-07-28 16:55:24,274 - INFO - ✅ Saved email analysis for 4f6jmb.shop
+2025-07-28 16:55:25,384 - INFO - ✅ Saved email analysis for 9yx4k9.shop
+2025-07-28 16:55:26,554 - INFO - ✅ Saved email analysis for jptfdvh.shop
+2025-07-28 16:55:27,428 - INFO - ✅ Saved email analysis for 24-1252363.shop
+2025-07-28 16:55:28,882 - INFO - ✅ Saved email analysis for c5ekwm.shop
+2025-07-28 16:55:29,593 - INFO - ✅ Saved email analysis for fzsgne12.shop
+2025-07-28 16:55:30,899 - INFO - ✅ Saved email analysis for tiyanaa.shop
+2025-07-28 16:55:32,200 - INFO - ✅ Saved email analysis for mrdmjy.shop
+2025-07-28 16:55:33,145 - INFO - ✅ Saved email analysis for gamaturka.shop
+2025-07-28 16:55:33,974 - INFO - ✅ Saved email analysis for kouzou-kaikaku.shop
+2025-07-28 16:55:34,626 - INFO - ✅ Saved email analysis for dailyusafashion.shop
+2025-07-28 16:55:35,166 - INFO - ✅ Saved email analysis for h05m2w.shop
+2025-07-28 16:55:35,677 - INFO - ✅ Saved email analysis for allday7.shop
+2025-07-28 16:55:36,508 - INFO - ✅ Saved email analysis for crayroyy.shop
+2025-07-28 16:55:42,611 - WARNING - DMARC lookup failed for eetaylor.com: The resolution lifetime expired after 5.100 seconds: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered The DNS operation timed out.
+2025-07-28 16:55:47,712 - WARNING - DNSBL check failed for eetaylor.com: The resolution lifetime expired after 5.100 seconds: Server Do53:8.8.8.8@53 answered SERVFAIL; Server Do53:1.1.1.1@53 answered The DNS operation timed out.
+2025-07-28 16:55:47,712 - INFO - Completed analysis for eetaylor.com in 56.11s
+2025-07-28 16:55:47,787 - INFO - ✅ Saved email analysis for eetaylor.com
+2025-07-28 16:55:48,492 - INFO - ✅ Email analysis completed. 50/50 domains saved.
+2025-08-15 17:37:54,847 - INFO - Initializing database...
+2025-08-15 17:37:54,925 - INFO - Loaded 1 domains
+2025-08-15 17:37:54,926 - INFO - Starting analysis for google.com
+2025-08-15 17:37:55,244 - INFO - Completed analysis for google.com in 0.32s
+2025-08-15 17:37:55,413 - INFO - ✅ Saved email analysis for google.com
+2025-08-15 17:37:56,859 - INFO - ✅ Email analysis completed. 1/1 domains saved.
+2025-08-18 13:02:30,210 - INFO - Initializing database...
+2025-08-18 13:02:30,272 - INFO - Loaded 1 domains
+2025-08-18 13:02:30,275 - INFO - Starting analysis for google.com
+2025-08-18 13:02:30,726 - INFO - Completed analysis for google.com in 0.45s
+2025-08-18 13:02:30,767 - ERROR - ❌ Failed to save google.com: (psycopg2.OperationalError) connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  sorry, too many clients already
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Traceback (most recent call last):
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\engine\base.py", line 146, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\engine\base.py", line 3298, in raw_connection
+    return self.pool.connect()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\pool\base.py", line 449, in connect
+    return _ConnectionFairy._checkout(self)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\pool\base.py", line 1264, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\pool\base.py", line 713, in checkout
+    rec = pool._do_get()
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\pool\impl.py", line 179, in _do_get
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\pool\impl.py", line 177, in _do_get
+    return self._create_connection()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\pool\base.py", line 390, in _create_connection
+    return _ConnectionRecord(self)
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\pool\base.py", line 675, in __init__
+    self.__connect()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\pool\base.py", line 901, in __connect
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\pool\base.py", line 897, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\engine\create.py", line 646, in connect
+    return dialect.connect(*cargs, **cparams)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\engine\default.py", line 625, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\psycopg2\__init__.py", line 135, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+psycopg2.OperationalError: connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  sorry, too many clients already
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\admin3\Desktop\new1\new_one\backend\scripts_collect\email_analysis.py", line 193, in save_email_analysis
+    domain = get_or_create_domain(session, domain_name)
+  File "c:\Users\admin3\Desktop\new1\new_one\backend\scripts_collect\email_analysis.py", line 180, in get_or_create_domain
+    domain = session.query(Domain).filter(Domain.domain_name == domain_name).first()
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\query.py", line 2759, in first
+    return self.limit(1)._iter().first()  # type: ignore
+           ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\query.py", line 2858, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+                                                  ~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+        params,
+        ^^^^^^^
+        execution_options={"_sa_orm_load_options": self.load_options},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\session.py", line 2365, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\session.py", line 2241, in _execute_internal
+    conn = self._connection_for_bind(bind)
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\session.py", line 2110, in _connection_for_bind
+    return trans._connection_for_bind(engine, execution_options)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 2, in _connection_for_bind
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\state_changes.py", line 139, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\session.py", line 1189, in _connection_for_bind
+    conn = bind.connect()
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\engine\base.py", line 3274, in connect
+    return self._connection_cls(self)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\engine\base.py", line 148, in __init__
+    Connection._handle_dbapi_exception_noconnection(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        err, dialect, engine
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\engine\base.py", line 2439, in _handle_dbapi_exception_noconnection
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\engine\base.py", line 146, in __init__
+    self._dbapi_connection = engine.raw_connection()
+                             ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\engine\base.py", line 3298, in raw_connection
+    return self.pool.connect()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\pool\base.py", line 449, in connect
+    return _ConnectionFairy._checkout(self)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\pool\base.py", line 1264, in _checkout
+    fairy = _ConnectionRecord.checkout(pool)
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\pool\base.py", line 713, in checkout
+    rec = pool._do_get()
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\pool\impl.py", line 179, in _do_get
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\pool\impl.py", line 177, in _do_get
+    return self._create_connection()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\pool\base.py", line 390, in _create_connection
+    return _ConnectionRecord(self)
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\pool\base.py", line 675, in __init__
+    self.__connect()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\pool\base.py", line 901, in __connect
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\util\langhelpers.py", line 146, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\pool\base.py", line 897, in __connect
+    self.dbapi_connection = connection = pool._invoke_creator(self)
+                                         ~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\engine\create.py", line 646, in connect
+    return dialect.connect(*cargs, **cparams)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\engine\default.py", line 625, in connect
+    return self.loaded_dbapi.connect(*cargs, **cparams)  # type: ignore[no-any-return]  # NOQA: E501
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin3\AppData\Roaming\Python\Python313\site-packages\psycopg2\__init__.py", line 135, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+sqlalchemy.exc.OperationalError: (psycopg2.OperationalError) connection to server at "localhost" (127.0.0.1), port 5432 failed: FATAL:  sorry, too many clients already
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-08-18 13:02:31,991 - INFO - ✅ Email analysis completed. 0/1 domains saved.
+2025-08-18 14:27:58,565 - INFO - Initializing database...
+2025-08-18 14:27:58,722 - INFO - Loaded 1 domains
+2025-08-18 14:27:58,723 - INFO - Starting analysis for google.com
+2025-08-18 14:27:59,136 - INFO - Completed analysis for google.com in 0.41s
+2025-08-18 14:27:59,247 - INFO - ✅ Saved email analysis for google.com
+2025-08-18 14:27:59,977 - INFO - ✅ Email analysis completed. 1/1 domains saved.
+2025-08-19 10:45:01,794 - INFO - Initializing database...
+2025-08-19 10:45:01,863 - INFO - Loaded 1 domains
+2025-08-19 10:45:01,864 - INFO - Starting analysis for http://budsdoc.com
+2025-08-19 10:45:01,902 - WARNING - MX lookup failed for http://budsdoc.com: The DNS query name does not exist: http://budsdoc.com.
+2025-08-19 10:45:01,930 - WARNING - SPF lookup failed for http://budsdoc.com: The DNS query name does not exist: http://budsdoc.com.
+2025-08-19 10:45:02,092 - WARNING - DMARC lookup failed for http://budsdoc.com: The DNS query name does not exist: _dmarc.http://budsdoc.com.
+2025-08-19 10:45:02,124 - WARNING - DNSBL check failed for http://budsdoc.com: The DNS query name does not exist: http://budsdoc.com.
+2025-08-19 10:45:02,125 - INFO - Completed analysis for http://budsdoc.com in 0.26s
+2025-08-19 10:45:02,196 - INFO - ✅ Saved email analysis for http://budsdoc.com
+2025-08-19 10:45:03,077 - INFO - ✅ Email analysis completed. 1/1 domains saved.

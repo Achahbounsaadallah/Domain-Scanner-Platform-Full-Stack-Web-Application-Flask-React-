@@ -1,0 +1,69 @@
+2025-08-18 13:26:33,393 - WARNING - No scripts were selected to run.
+2025-08-18 13:27:19,067 - INFO - Starting data collection for the following scripts: collect_domains.py, dapa2.py, email_analysis.py, tech_info.py, web_analysis.py
+2025-08-18 13:27:19,069 - INFO - Running with a maximum of 3 parallel workers.
+2025-08-18 13:27:19,070 - INFO - --- Running collect_domains.py ---
+2025-08-18 13:27:19,071 - INFO - --- Running dapa2.py ---
+2025-08-18 13:27:19,072 - INFO - --- Running email_analysis.py ---
+2025-08-18 13:27:19,117 - ERROR - --- dapa2.py failed with return code 2 ---
+2025-08-18 13:27:19,118 - ERROR - --- email_analysis.py failed with return code 2 ---
+2025-08-18 13:27:19,120 - ERROR - Error from dapa2.py:
+C:\Program Files\Python313\python.exe: can't open file 'C:\\Users\\admin3\\Desktop\\new1\\new_one\\backend\\dapa2.py': [Errno 2] No such file or directory
+
+2025-08-18 13:27:19,121 - ERROR - --- collect_domains.py failed with return code 2 ---
+2025-08-18 13:27:19,124 - ERROR - Error from email_analysis.py:
+C:\Program Files\Python313\python.exe: can't open file 'C:\\Users\\admin3\\Desktop\\new1\\new_one\\backend\\email_analysis.py': [Errno 2] No such file or directory
+
+2025-08-18 13:27:19,128 - INFO - --- Running tech_info.py ---
+2025-08-18 13:27:19,129 - INFO - --- Running web_analysis.py ---
+2025-08-18 13:27:19,140 - ERROR - Error from collect_domains.py:
+C:\Program Files\Python313\python.exe: can't open file 'C:\\Users\\admin3\\Desktop\\new1\\new_one\\backend\\collect_domains.py': [Errno 2] No such file or directory
+
+2025-08-18 13:27:19,209 - ERROR - --- web_analysis.py failed with return code 2 ---
+2025-08-18 13:27:19,210 - ERROR - Error from web_analysis.py:
+C:\Program Files\Python313\python.exe: can't open file 'C:\\Users\\admin3\\Desktop\\new1\\new_one\\backend\\web_analysis.py': [Errno 2] No such file or directory
+
+2025-08-18 13:27:19,219 - ERROR - --- tech_info.py failed with return code 2 ---
+2025-08-18 13:27:19,221 - ERROR - Error from tech_info.py:
+C:\Program Files\Python313\python.exe: can't open file 'C:\\Users\\admin3\\Desktop\\new1\\new_one\\backend\\tech_info.py': [Errno 2] No such file or directory
+
+2025-08-18 13:27:19,230 - INFO - --- Data Collection Summary ---
+2025-08-18 13:27:19,230 - INFO - dapa2.py             | Status: Failed
+2025-08-18 13:27:19,230 - INFO - email_analysis.py    | Status: Failed
+2025-08-18 13:27:19,230 - INFO - collect_domains.py   | Status: Failed
+2025-08-18 13:27:19,231 - INFO - web_analysis.py      | Status: Failed
+2025-08-18 13:27:19,231 - INFO - tech_info.py         | Status: Failed
+2025-08-18 13:27:19,231 - INFO - --- All tasks completed. ---
+2025-08-18 14:25:36,737 - INFO - Starting data collection for the following scripts: collect_domains.py, dapa2.py, email_analysis.py, tech_info.py, web_analysis.py
+2025-08-18 14:25:36,738 - INFO - Running with a maximum of 3 parallel workers.
+2025-08-18 14:25:36,739 - INFO - --- Running collect_domains.py ---
+2025-08-18 14:25:36,739 - INFO - --- Running dapa2.py ---
+2025-08-18 14:25:36,740 - INFO - --- Running email_analysis.py ---
+2025-08-18 14:25:36,788 - ERROR - --- dapa2.py failed with return code 2 ---
+2025-08-18 14:25:36,788 - ERROR - --- collect_domains.py failed with return code 2 ---
+2025-08-18 14:25:36,790 - ERROR - Error from dapa2.py:
+C:\Program Files\Python313\python.exe: can't open file 'C:\\Users\\admin3\\Desktop\\new1\\new_one\\backend\\dapa2.py': [Errno 2] No such file or directory
+
+2025-08-18 14:25:36,791 - ERROR - Error from collect_domains.py:
+C:\Program Files\Python313\python.exe: can't open file 'C:\\Users\\admin3\\Desktop\\new1\\new_one\\backend\\collect_domains.py': [Errno 2] No such file or directory
+
+2025-08-18 14:25:36,791 - INFO - --- Running tech_info.py ---
+2025-08-18 14:25:36,792 - INFO - --- Running web_analysis.py ---
+2025-08-18 14:25:36,793 - ERROR - --- email_analysis.py failed with return code 2 ---
+2025-08-18 14:25:36,794 - ERROR - Error from email_analysis.py:
+C:\Program Files\Python313\python.exe: can't open file 'C:\\Users\\admin3\\Desktop\\new1\\new_one\\backend\\email_analysis.py': [Errno 2] No such file or directory
+
+2025-08-18 14:25:36,834 - ERROR - --- web_analysis.py failed with return code 2 ---
+2025-08-18 14:25:36,840 - ERROR - Error from web_analysis.py:
+C:\Program Files\Python313\python.exe: can't open file 'C:\\Users\\admin3\\Desktop\\new1\\new_one\\backend\\web_analysis.py': [Errno 2] No such file or directory
+
+2025-08-18 14:25:36,841 - ERROR - --- tech_info.py failed with return code 2 ---
+2025-08-18 14:25:36,853 - ERROR - Error from tech_info.py:
+C:\Program Files\Python313\python.exe: can't open file 'C:\\Users\\admin3\\Desktop\\new1\\new_one\\backend\\tech_info.py': [Errno 2] No such file or directory
+
+2025-08-18 14:25:36,854 - INFO - --- Data Collection Summary ---
+2025-08-18 14:25:36,854 - INFO - dapa2.py             | Status: Failed
+2025-08-18 14:25:36,854 - INFO - collect_domains.py   | Status: Failed
+2025-08-18 14:25:36,856 - INFO - email_analysis.py    | Status: Failed
+2025-08-18 14:25:36,856 - INFO - web_analysis.py      | Status: Failed
+2025-08-18 14:25:36,856 - INFO - tech_info.py         | Status: Failed
+2025-08-18 14:25:36,857 - INFO - --- All tasks completed. ---
